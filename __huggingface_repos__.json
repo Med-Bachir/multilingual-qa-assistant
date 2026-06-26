@@ -1,0 +1,1 @@
+{"repos": [{"repoId": "xlm-roberta-base", "repoType": "model", "commitHash": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089", "filePaths": ["config.json", "tokenizer.json", "sentencepiece.bpe.model", "tokenizer_config.json", "model.safetensors"]}]}
